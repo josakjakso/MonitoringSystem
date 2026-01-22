@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MonitoringSystem/MonitoringSystem.csproj" />
+  <Project Path="WorkerService1/WorkerService1.csproj" Id="184fa1da-6f8f-43bc-b960-f6106d08d324" />
+</Solution>
